@@ -1,0 +1,30 @@
+/* css directives  */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @media  */
+
+body {
+  @apply bg-neutral-950 text-white;
+}
+
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.flex-space-between {
+  @apply flex items-center justify-between;
+}
+
+.fixed-top {
+  @apply fixed top-0 left-0 right-0 z-50;
+}
+
+.active {
+  @apply bg-orange-500 text-white rounded-full px-3 py-2;
+}
+
+.row{
+  @apply flex flex-wrap items-center justify-center gap-x-3 ;
+}
